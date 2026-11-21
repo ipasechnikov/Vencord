@@ -138,6 +138,7 @@
                 "src/plugins/shikiCodeblocks.desktop/previewExample.tsx",
                 "src/utils/apng.ts",
                 "src/utils/intlHash.ts",
+                "src/userplugins/shareActiveWindow.desktop/vendor/**",
                 "browser/userscript.meta.js"
             ],
             "rules": {
