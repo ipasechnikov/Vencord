@@ -1,0 +1,13 @@
+/*
+ * Vencord, a Discord client mod
+ * Copyright (c) 2026 Vendicated and contributors
+ * SPDX-License-Identifier: GPL-3.0-or-later
+ */
+
+.vc-plugin-loader-uninstall:enabled:is(:hover, :focus-visible) {
+    color: var(--status-danger);
+}
+
+.vc-plugin-loader-uninstall:disabled {
+    opacity: 0.5;
+}
